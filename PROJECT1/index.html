@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         *{
+            margin:0px;
+            padding:0px;
+            box-sizing:border-box;
+        }
+        body{
+            /* background-image :url("nancy3.jpeg"); */
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position:cover;
+            background-attachment: fixed;
+        }
+        .navbar{
+            width: 100%;
+            height:70px;
+            border: 2px solid white;
+            background-color: rgb(142, 120, 223);
+            color:rgb(24, 24, 23);
+
+            padding:5px;
+            
+        }
+        .logo{
+            float:left;
+            margin-left: 60px;
+        }
+        ul{
+            float: right;
+            margin-right: 400px;
+        }
+        li{
+            display: inline;
+            position: static;
+            
+             
+        }
+        li a{
+            font-size:x-large;
+            color:rgb(22, 22, 21);
+            text-decoration:none ;
+            padding: 5px; ;
+        }
+        .hero{
+            width: 100%;
+            height:600px;
+            overflow: hidden;
+            position: relative;
+            color:beige;
+
+           
+            
+        }
+        .hero-image img{
+            position: absolute;
+            top :0;
+            left:0;
+            width:100%;
+            height:100%;
+            z-index: -1;
+        }
+        .hero-content{
+            position: absolute;
+            top:50%;
+            left:50%;
+            transform: translate(-50%,-50%);
+            text-align: center;
+        }.hero-content h1{
+            font-family: "Dongel-bold";
+            font-size: 4rem;
+        }
+        .hero-content p{
+            font-family: "Dongel-rectangle";
+            font-size: 1.8rem;
+            margin-top:-20px;
+            margin-bottom:20px ;
+        }
+        .hero-botton{
+            display: inline-block;
+            text-decoration: none;
+            color:rgb(246, 240, 240);
+            background-color: blue;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-family: "Dongle-light";
+            font-size: 1.6rem;
+            transition:  ease 0.3s;
+        }
+        .hero-botton:hover{
+            background-color: brown;
+        }
+        section{
+    padding:50px 20px;
+    text-align:center;
+}
+        .destinations{
+            width:100%;
+            height: 600px;
+            text-align: center;
+            margin-right: 30px;
+            padding: 50px;
+            align-items: center;
+           }
+        
+.destinations-items{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}         
+.destination-grid{
+    width:300px;
+    height:370px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    align-items:center;
+    margin:20px;
+    border:2px solid #333;
+    border-radius:10px;
+    box-shadow:10px 10px 20px rgba(0,0,0,0.2);
+    transition:0.4s;
+    overflow:hidden;
+    padding-bottom:15px;
+}
+
+.destination-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.destination-grid:hover{
+    transform:translateY(-10px) scale(1.05);
+}
+
+/* BUTTON */
+.destination-button{
+    text-decoration:none;
+    background:blue;
+    color:white;
+    padding:10px 20px;
+    border-radius:30px;
+}
+
+.destination-button:hover{
+    background:brown;
+}
+/* ABOUT */
+.about{
+    padding:40px;
+}
+
+/* CONTACT */
+.contact input{
+    width:250px;
+    padding:8px;
+    margin:5px 0;
+}
+
+.contact-button{
+    display:inline-block;
+    margin-top:10px;
+    padding:10px 20px;
+    background:blue;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+}
+
+.contact-button:hover{
+    background:brown;
+}
+ </style>
+</head>
+<body>
+     <nav class="navbar"><br>
+        <div  class="logo" >
+           <img src="img3.jpeg" alt="" width="50px">
+        </div>
+        <ul>
+            <h2><li><a href="#">Home</a></li>
+            <li><a href="#s1">About</a></li>
+            <li><a href="#s2">Hotels</a></li>
+            <li><a href="#s3">Destination</a></li>
+        <li><a href="#s4">Contact</a></li></h2>
+        </ul></nav>
+        <section class="hero" >
+            <div class="hero-image">
+                <img src="nancy3.jpeg" alt="">
+            </div>
+            <div class="hero-content">
+                <h1>Welcome to our travel website</h1>
+                <p>discover amazing destination and book your next trip with us</p>
+                <a href="#" class="hero-botton">book now</a>
+            </div>
+        </section><hr>
+        <!-- destinations -->
+         <section id="s3" >
+    <h1>Destinations</h1>
+
+    <div class="destinations-items">
+        <div class="destination-grid">
+            <img src="d2.jpeg">
+            <h1>India Gate</h1>
+        </div>
+
+        <div class="destination-grid">
+            <img src="d3.jpeg">
+            <h1>Lake Palace</h1>
+        </div>
+
+        <div class="destination-grid">
+            <img src="d1.jpeg">
+            <h1>Taj Mahal</h1>
+        </div>
+    </div>
+</section>
+
+
+    <!-- destination end -->
+
+       <!-- hotel start -->
+    <section id="s2">
+    <h1>Hotels</h1>
+
+    <div class="destinations-items">
+        <div class="destination-grid">
+            <img src="i1.jpeg">
+            <h3>Shangri-La's Eros</h3>
+            <p>A 5-star luxury hotel in Connaught Place with close proximity to India Gate, offering sumptuous dining and a full-service spa. 
+Expedia
+Expedia
+ +1
+Image of Le Méridien New Delhi
+L</p>
+            <a href="#" class="destination-button">Explore</a>
+        </div>
+
+        <div class="destination-grid">
+            <img src="L1.jpeg">
+            <h3>Taj Fateh Prakash Palace</h3>
+            <p>A historic 5-star palace hotel offering luxurious suites with direct views of Lake Pichola and the Taj Lake Palace.</p>
+            <a href="#" class="destination-button">Explore</a>
+        </div>
+
+        <div class="destination-grid">
+            <img src="t1.jpeg">
+            <h3>Oberoi Amarvilas</h3>
+            <p>Situated just 600 meters from the Taj Mahal, this 5-star hotel is renowned for its uninterrupted views of the monument from every room, opulent Mughal-inspired architecture, and exquisite dining.</p>
+            <a href="#" class="destination-button">Explore</a>
+        </div>
+    </div>
+</section>
+       
+    <!-- hotel end -->
+ 
+    <!-- ABOUT -->
+<section id="s1" class="about">
+    <h1>About Us</h1>
+    <p>
+        Welcome to Explore World, your trusted partner in creating unforgettable travel experiences.
+        We help you discover beautiful destinations and plan amazing trips.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section id="s4" class="contact">
+    <h1>Contact Me</h1>
+
+    <input type="text" placeholder="Enter your name"><br>
+    <input type="email" placeholder="Enter your email"><br>
+    <input type="number" placeholder="Enter your phone"><br>
+    <input type="text" placeholder="Enter your message"><br>
+
+    <a href="#" class="contact-button">Send Message</a>
+</section>
+</body>
+</html>
